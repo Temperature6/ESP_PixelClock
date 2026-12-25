@@ -10,14 +10,15 @@
 #include "freertos/task.h"
 
 #include "pixel_screen.h"
+#include "ws2812.h"
 
 
 void app_main(void)
 {
     printf("Hello Pixel Clock\n");
 
-    pixel_init();
-    pixel_test();
+    ws2812_init();
+    ws2812_test();
 
 
     while (1)
