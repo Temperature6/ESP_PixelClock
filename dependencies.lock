@@ -1,0 +1,18 @@
+dependencies:
+  esp-idf-lib/max7219:
+    component_hash: e3eff91d15a296b97ddf7fb06920d3f769ef5004dc25ece209478a79c94bf770
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.1.3
+  idf:
+    source:
+      type: idf
+    version: 6.0.0
+direct_dependencies:
+- esp-idf-lib/max7219
+- idf
+manifest_hash: 41598deb5ecdc0fc199db3c59b18703eb6a502769bc441210fda09c9fd8298e2
+target: esp32c3
+version: 3.0.0
