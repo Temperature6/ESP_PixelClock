@@ -4,14 +4,7 @@
 #include "driver/spi_master.h"
 #include "esp_err.h"
 #include "max7219.h"
-
-#define MAX7219_CASCADE_SIZE        2
-
-#define MAX7219_SPI_HOST            SPI2_HOST
-#define MAX7219_SPI_SCK             GPIO_NUM_2
-#define MAX7219_SPI_MOSI            GPIO_NUM_3
-#define MAX7219_SPI_CS              GPIO_NUM_4
-#define MAX7219_SPI_FREQ            10000
+#include "hardware_cfg.h"
 
 static max7219_t pixel;
 

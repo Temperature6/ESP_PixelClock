@@ -2,10 +2,7 @@
 #include <led_strip.h>
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
-
-#define WS2812_GPIO         GPIO_NUM_19
-#define WS2812_LED_NUM      16
-#define WS2812_RMT_RES_HZ   (10 * 1000 * 1000)
+#include "hardware_cfg.h"
 
 static led_strip_handle_t strip;
 
