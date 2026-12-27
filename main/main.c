@@ -18,8 +18,15 @@ void app_main(void)
 {
     printf("Hello Pixel Clock\n");
 
+    //硬件初始化
     aht_sensor_init();
+    pixel_init();
+    ws2812_init();
+
+    //硬件测试
     aht_sensor_test();
+    pixel_test();
+    ws2812_test();
 
 
     while (1)
