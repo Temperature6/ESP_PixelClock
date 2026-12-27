@@ -11,14 +11,15 @@
 
 #include "pixel_screen.h"
 #include "ws2812.h"
+#include "aht_sensor.h"
 
 
 void app_main(void)
 {
     printf("Hello Pixel Clock\n");
 
-    ws2812_init();
-    ws2812_test();
+    aht_sensor_init();
+    aht_sensor_test();
 
 
     while (1)

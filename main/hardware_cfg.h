@@ -8,7 +8,7 @@
 #define MAX7219_SPI_HOST            SPI2_HOST
 #define MAX7219_SPI_SCK             GPIO_NUM_2
 #define MAX7219_SPI_MOSI            GPIO_NUM_3
-#define MAX7219_SPI_CS              GPIO_NUM_4
+#define MAX7219_SPI_CS              GPIO_NUM_7
 #define MAX7219_SPI_FREQ            10000
 
 /* 
@@ -21,6 +21,9 @@
 /* 
 * I2C 总线配置
 */
+#define I2C_BUS_PORT        I2C_NUM_0
+#define I2C_BUS_SDA         GPIO_NUM_4
+#define I2C_BUS_SCL         GPIO_NUM_5
 
 
 #endif //HARDWARE_CFG_H_
