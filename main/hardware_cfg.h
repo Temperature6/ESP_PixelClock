@@ -25,5 +25,12 @@
 #define I2C_BUS_SDA         GPIO_NUM_4
 #define I2C_BUS_SCL         GPIO_NUM_5
 
+/* 
+* 按键 GPIO 配置
+*/
+#define BTN_1_GPIO          GPIO_NUM_18
+#define BTN_2_GPIO          GPIO_NUM_10
+#define BTN_3_GPIO          GPIO_NUM_8
+
 
 #endif //HARDWARE_CFG_H_
