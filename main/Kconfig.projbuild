@@ -1,0 +1,46 @@
+menu "Pixel Clock Configuration"
+
+    config PIXEL_CLOCK_WIFI_SSID
+        string "Default WiFi SSID (optional)"
+        default ""
+        help
+            默认连接的 WiFi 名称（留空时首次开机将自动启动 SoftAP 网页配网模式）。
+            通过网页配网保存后的 WiFi 凭据会持久化存储在 NVS 中并优先使用。
+
+    config PIXEL_CLOCK_WIFI_PASSWORD
+        string "Default WiFi Password (optional)"
+        default ""
+        help
+            默认连接的 WiFi 密码。
+
+    config PIXEL_CLOCK_AP_SSID
+        string "SoftAP Provisioning SSID"
+        default "ESP_PixelClock"
+        help
+            进入网页配网/控制热点模式时广播的 WiFi 名称（开放热点，访问 http://192.168.4.1）。
+
+    config PIXEL_CLOCK_TIMEZONE
+        string "POSIX Timezone String"
+        default "CST-8"
+        help
+            POSIX 格式时区字符串，默认为中国标准时间 CST-8（UTC+8）。
+
+    config PIXEL_CLOCK_NTP_SERVER1
+        string "Primary NTP Server"
+        default "ntp.aliyun.com"
+        help
+            主 NTP 校时服务器地址。
+
+    config PIXEL_CLOCK_NTP_SERVER2
+        string "Secondary NTP Server"
+        default "ntp.tencent.com"
+        help
+            备用 NTP 校时服务器地址 1。
+
+    config PIXEL_CLOCK_NTP_SERVER3
+        string "Tertiary NTP Server"
+        default "pool.ntp.org"
+        help
+            备用 NTP 校时服务器地址 2。
+
+endmenu

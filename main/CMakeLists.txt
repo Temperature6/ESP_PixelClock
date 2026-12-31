@@ -1,3 +1,25 @@
-idf_component_register(SRCS "aht_sensor.c" "main.c" "pixel_screen.c" "ws2812.c" "aht_sensor.c"
-                       PRIV_REQUIRES spi_flash
-                       INCLUDE_DIRS "")
+idf_component_register(
+    SRCS
+        "main.c"
+        "app_config.c"
+        "rtc_pcf8563.c"
+        "aht_sensor.c"
+        "pixel_font.c"
+        "pixel_screen.c"
+        "ws2812.c"
+        "button_mgr.c"
+        "wifi_time_mgr.c"
+        "clock_ui.c"
+    PRIV_REQUIRES
+        spi_flash
+        nvs_flash
+        esp_wifi
+        esp_event
+        esp_netif
+        esp_http_server
+        esp_driver_gpio
+        esp_driver_spi
+        esp_timer
+        lwip
+    INCLUDE_DIRS ""
+)
